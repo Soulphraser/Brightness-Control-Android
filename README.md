@@ -25,7 +25,7 @@ Made for (and tested on) the **Retroid Pocket Classic** (Android 14). It may wor
 
 ## Download
 
-Grab **`Brightness-Control-Android-v1.0.zip`** from the [Releases page](../../releases) and unzip it on a Windows PC.
+Download **[`Brightness-Control-Android-v1.0.zip`](download/Brightness-Control-Android-v1.0.zip?raw=true)** (also on the [Releases page](../../releases)) and unzip it on a Windows PC.
 
 ## Install (Windows)
 

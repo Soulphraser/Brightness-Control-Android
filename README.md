@@ -101,6 +101,10 @@ The app is plain Java with no Gradle and no dependencies. See [`app/build.sh`](a
 | `AdbSelfStart.java` | Minimal on-device ADB client used by auto-restart |
 | `SelfStartReceiver.java` | Triggers auto-restart at boot and during install |
 
+## License
+
+[MIT](LICENSE) — free to use, modify and share. Provided as-is, without warranty.
+
 ---
 
 ### 🤖 Made with AI

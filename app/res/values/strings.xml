@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Select Brightness</string>
+    <string name="desc">Hold Select and press or hold Volume Up/Down to change screen brightness. Volume keys on their own change media volume. Both use the same on-screen bar.</string>
+</resources>

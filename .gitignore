@@ -1,0 +1,5 @@
+*.apk
+*.jks
+*.keystore
+app/build/
+installer/files/platform-tools/
